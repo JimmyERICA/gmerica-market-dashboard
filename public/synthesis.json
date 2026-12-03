@@ -1,6 +1,6 @@
 {
-  "paragraph": "The Granville composite delivers a conditionally bullish primary verdict of 60 out of 100, capped strictly by an active breadth divergence as the equal-weight RSP/SPY ratio slipped 0.42% against rising headline equities. Beneath this narrow leadership, internal risk appetite is firing on all cylinders, evidenced by powerful surges in high-beta relative to low-volatility (SPHB/SPLV up 4.49%), bellwether semiconductors (SOXX/SPY gaining 4.17%), and an aggressive rotation away from defensives (XLP/XLY down 1.67%). Macro conditions cleanly validate this risk bid, characterized by tightening high-yield credit spreads at 3.60% (HYG/LQD up 0.59%), steady 10-year real yields at 2.78%, and a docile VIX at 19.64 anchored by an orderly contango structure (14.2 front-month to 20.8 back-month). Lean bullish for today's session with a focus on tech and high-beta momentum, but keep trade sizing disciplined given that Granville's breadth penalty signals a tape overly dependent on concentrated leadership.",
-  "compositeScore": 60,
-  "model": "gemini-flash-latest",
-  "generatedAt": "2026-12-02T11:45:12.915Z"
+  "paragraph": "Today's Granville composite reading registers at a constructive 63 out of 100 with zero breadth divergence warnings, signaling a structurally sound background for the session. Internal participation is being heavily anchored by aggressive risk-on leadership, underscored by bellwether semiconductors surging +3.30% relative to the S&P 500 and high beta outperforming low volatility by +2.30%. This underlying equity strength is well-supported by benign macro conditions, highlighted by a calm VIX at 19.09 operating in steep contango and stable high-yield credit spreads holding firm at 3.48%. Although rising 10-year real yields at 2.88% and a strengthening yen at 160.35 bear watching, neutral readings across defensives and transportations suggest a lack of systemic friction. Expect the market to maintain its upward trajectory, favoring a moderately bullish directional lean for today's session.",
+  "compositeScore": 63,
+  "model": "gemini-flash-lite-latest",
+  "generatedAt": "2026-12-03T15:50:18.472Z"
 }
